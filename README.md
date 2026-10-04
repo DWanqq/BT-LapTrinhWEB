@@ -12,7 +12,7 @@
 | **Mã sinh viên (MSSV)** | `K235480106057` |
 | **Lớp** | K59KMT |
 | **Repository** | [BT-LapTrinhWEB](https://github.com/DWanqq/BT-LapTrinhWEB) |
-| **Tên miền Public** | [web-login-dwanqq.serveousercontent.com](https://web-login-dwanqq.serveousercontent.com) |
+| **Tên miền Public** | [dwanqq.id.vn](https://dwanqq.id.vn) |
 
 ---
 
