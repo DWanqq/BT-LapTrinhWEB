@@ -22,3 +22,9 @@ services:
       - website1
       - website2
     restart: always
+
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    container_name: cloudflared
+    restart: unless-stopped
+    command: "tunnel --no-autoupdate run --token eyJhIjoiYWNlMWY3ZmZjODUwZjUzNTcxOGIyYzdiODAzYTkxNTEiLCJ0IjoiMDdmZGRhYWEtODVmYi00Nzk0LTgwYzMtNmExZmM4Njc1YmE2IiwicyI6Ik9UVmhOMlZtT1dVdE0yVXdaQzAwWm1GaExXRXdPREV0TXpBM04yTTJZMlZoTW1VdyJ9"
