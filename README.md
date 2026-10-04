@@ -38,9 +38,9 @@
 ---
 
 ### 3. Giao diện Website 1 (Form Đăng nhập)
-![Website 1](evidence/03-web1.png)
+![Website 1](evidence/03-web1.jpg)
 
 ---
 
 ### 4. Giao diện Website 2 (Trang Quản trị / Dashboard)
-![Website 2](evidence/04-web2.png)
+![Website 2](evidence/04-web2.jpg)
