@@ -1,4 +1,3 @@
-<p align="center"><img src="evidence/logo-tnut.png" alt="Đại học Kỹ thuật Công nghiệp" width="140"></p>
 
 # BÁO CÁO BÀI TẬP LỚN — MÔN PHÁT TRIỂN ỨNG DỤNG TRÊN NỀN WEB
 
@@ -883,4 +882,3 @@ BT-LapTrinhWEB/
     └── hinh/             (23 ảnh HÌNH 01–18, 21–25 từ bản báo cáo Word)
 ```
 
-> **Lưu ý bảo mật:** Tunnel Token và mật khẩu cơ sở dữ liệu chỉ lưu trong tệp `.env` (đã đưa vào `.gitignore`, quyền 600). Không ghi giá trị thật vào README, file cấu hình hay ảnh chụp công khai. Trước khi push lên GitHub Public, kiểm tra lại từng ảnh: 3 ảnh trong `BAI_1_REVIEW/` hiện một phần email tài khoản Cloudflare trên thanh tab trình duyệt.
